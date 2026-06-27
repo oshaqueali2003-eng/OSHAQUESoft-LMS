@@ -1,0 +1,1103 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "username": "admin",
+            "password": "admin123",
+            "role": "admin",
+            "class": "All"
+        },
+        {
+            "id": 2,
+            "username": "teacher_cs",
+            "password": "teacher123",
+            "role": "teacher",
+            "class": "Computer Science"
+        },
+        {
+            "id": 4,
+            "username": "teacher_eng",
+            "password": "teacher123",
+            "role": "teacher",
+            "class": "Pre-Engineering"
+        },
+        {
+            "id": 5,
+            "username": "teacher_it",
+            "password": "teacher123",
+            "role": "teacher",
+            "class": "Information Technology"
+        }
+    ],
+    "classes": [
+        {
+            "id": 1,
+            "name": "Computer Science",
+            "code": "CS",
+            "subjects": [
+                "Mathematics",
+                "Physics",
+                "Programming",
+                "Database",
+                "Web Development"
+            ],
+            "sections": [
+                "A",
+                "B",
+                "C"
+            ],
+            "fees": 95000
+        },
+        {
+            "id": 2,
+            "name": "Pre-Medical",
+            "code": "PM",
+            "subjects": [
+                "Biology",
+                "Chemistry",
+                "Physics",
+                "English",
+                "Urdu"
+            ],
+            "sections": [
+                "A",
+                "B"
+            ],
+            "fees": 95000
+        },
+        {
+            "id": 3,
+            "name": "Pre-Engineering",
+            "code": "PE",
+            "subjects": [
+                "Mathematics",
+                "Physics",
+                "Chemistry",
+                "Computer",
+                "English"
+            ],
+            "sections": [
+                "A",
+                "B",
+                "C"
+            ],
+            "fees": 95000
+        },
+        {
+            "id": 4,
+            "name": "Information Technology",
+            "code": "IT",
+            "subjects": [
+                "Programming",
+                "Networking",
+                "Database",
+                "Web Development",
+                "Cybersecurity"
+            ],
+            "sections": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G",
+                "H"
+            ],
+            "fees": 85000
+        }
+    ],
+    "teachers": [
+        {
+            "id": 1,
+            "username": "teacher_cs",
+            "name": "Prof. Ahmed Raza",
+            "class": "Computer Science",
+            "email": "ahmed@college.edu",
+            "phone": "03001234001"
+        },
+        {
+            "id": 3,
+            "username": "teacher_eng",
+            "name": "Prof. Bilal Hassan",
+            "class": "Pre-Engineering",
+            "email": "bilal@college.edu",
+            "phone": "03001234003"
+        },
+        {
+            "id": 4,
+            "username": "teacher_it",
+            "name": "Prof. Sara Ali",
+            "class": "Information Technology",
+            "email": "sara@college.edu",
+            "phone": "03001234004"
+        }
+    ],
+    "students": [
+        {
+            "roll": "CS-001",
+            "name": "Sajjad Siyal",
+            "class": "Computer Science",
+            "section": "A",
+            "parent_contact": "03001234567",
+            "address": "Karachi",
+            "image": "sajjad.jpg",
+            "username": "CS-001",
+            "password": "sajjad123",
+            "admission_date": "2026-01-01",
+            "attendance": {
+                "2026-04-27": "Absent"
+            },
+            "fees": {
+                "total": 95000,
+                "paid": 95000,
+                "due": 0,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "CS-002",
+            "name": "Oshaque Ali",
+            "class": "Computer Science",
+            "section": "A",
+            "parent_contact": "03001234568",
+            "address": "Hyderabad",
+            "image": "/static/images/CS-002_oaj.jpg",
+            "username": "CS-002",
+            "password": "oshaque123",
+            "admission_date": "2026-01-01",
+            "attendance": {
+                "2026-04-26": "Leave",
+                "2026-04-27": "Present"
+            },
+            "fees": {
+                "total": 95000,
+                "paid": 25000,
+                "due": 70000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "CS-003",
+            "name": "Usama",
+            "class": "Computer Science",
+            "section": "B",
+            "parent_contact": "03001234569",
+            "address": "Lahore",
+            "image": "usama.jpg",
+            "username": "CS-003",
+            "password": "usama123",
+            "admission_date": "2026-01-15",
+            "attendance": {
+                "2026-04-27": "Leave"
+            },
+            "fees": {
+                "total": 95000,
+                "paid": 30000,
+                "due": 65000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "CS-004",
+            "name": "Zain Ul Abdin",
+            "class": "Computer Science",
+            "section": "B",
+            "parent_contact": "03001234570",
+            "address": "Karachi",
+            "image": "zain.jpg",
+            "username": "CS-004",
+            "password": "zain123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 95000,
+                "paid": 50000,
+                "due": 45000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "CS-005",
+            "name": "Ambar Alam",
+            "class": "Computer Science",
+            "section": "C",
+            "parent_contact": "03001234571",
+            "address": "Hyderabad",
+            "image": "default.png",
+            "username": "CS-005",
+            "password": "ambar123",
+            "admission_date": "2026-02-01",
+            "attendance": {},
+            "fees": {
+                "total": 95000,
+                "paid": 10000,
+                "due": 85000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "CS-006",
+            "name": "Mir Hassan",
+            "class": "Computer Science",
+            "section": "C",
+            "parent_contact": "03001234572",
+            "address": "Sukkur",
+            "image": "mir.jpg",
+            "username": "CS-006",
+            "password": "mir123",
+            "admission_date": "2026-01-10",
+            "attendance": {},
+            "fees": {
+                "total": 95000,
+                "paid": 40000,
+                "due": 55000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "PM-001",
+            "name": "Tanveer Hussain",
+            "class": "Pre-Medical",
+            "section": "A",
+            "parent_contact": "03001234573",
+            "address": "Karachi",
+            "image": "tanveer.jpg",
+            "username": "PM-001",
+            "password": "tanveer123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 95000,
+                "paid": 85000,
+                "due": 10000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "PM-002",
+            "name": "Jam Mubshar",
+            "class": "Pre-Medical",
+            "section": "A",
+            "parent_contact": "03001234574",
+            "address": "Lahore",
+            "image": "jam.jpg",
+            "username": "PM-002",
+            "password": "jam123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 95000,
+                "paid": 20000,
+                "due": 75000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "PM-003",
+            "name": "Rubama Khanzada",
+            "class": "Pre-Medical",
+            "section": "B",
+            "parent_contact": "03001234575",
+            "address": "Hyderabad",
+            "image": "default.png",
+            "username": "PM-003",
+            "password": "rubama123",
+            "admission_date": "2026-02-01",
+            "attendance": {},
+            "fees": {
+                "total": 95000,
+                "paid": 85000,
+                "due": 10000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "PM-004",
+            "name": "Riaz Ali",
+            "class": "Pre-Medical",
+            "section": "B",
+            "parent_contact": "03001234576",
+            "address": "Karachi",
+            "image": "download.png",
+            "username": "PM-004",
+            "password": "riaz123",
+            "admission_date": "2026-01-15",
+            "attendance": {},
+            "fees": {
+                "total": 95000,
+                "paid": 15000,
+                "due": 80000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "PE-001",
+            "name": "Kulsoom Ali",
+            "class": "Pre-Engineering",
+            "section": "A",
+            "parent_contact": "03001234577",
+            "address": "Sukkur",
+            "image": "default.png",
+            "username": "PE-001",
+            "password": "kulsoom123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 95000,
+                "paid": 35000,
+                "due": 60000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "PE-002",
+            "name": "Kainat Channa",
+            "class": "Pre-Engineering",
+            "section": "A",
+            "parent_contact": "03001234578",
+            "address": "Karachi",
+            "image": "default.png",
+            "username": "PE-002",
+            "password": "kainat123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 95000,
+                "paid": 85000,
+                "due": 10000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "PE-003",
+            "name": "Ghulam Murtaza Korejo",
+            "class": "Pre-Engineering",
+            "section": "B",
+            "parent_contact": "03001234579",
+            "address": "Hyderabad",
+            "image": "gm.jpg",
+            "username": "PE-003",
+            "password": "gm123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 95000,
+                "paid": 25000,
+                "due": 70000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "PE-004",
+            "name": "Gulshan Keerio",
+            "class": "Pre-Engineering",
+            "section": "B",
+            "parent_contact": "03001234580",
+            "address": "Lahore",
+            "image": "default.png",
+            "username": "PE-004",
+            "password": "gulshan123",
+            "admission_date": "2026-02-01",
+            "attendance": {},
+            "fees": {
+                "total": 95000,
+                "paid": 10000,
+                "due": 85000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-001",
+            "name": "Sumair Ali",
+            "class": "Information Technology",
+            "section": "A",
+            "parent_contact": "03001234581",
+            "address": "Karachi",
+            "image": "sumair.jpeg",
+            "username": "IT-001",
+            "password": "sumair123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 85000,
+                "due": 0,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-002",
+            "name": "Sumair",
+            "class": "Information Technology",
+            "section": "A",
+            "parent_contact": "03001234582",
+            "address": "Hyderabad",
+            "image": "sumair2.jpeg",
+            "username": "IT-002",
+            "password": "sumair123",
+            "admission_date": "2026-01-15",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 30000,
+                "due": 55000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-003",
+            "name": "Muhammad Hassan",
+            "class": "Information Technology",
+            "section": "B",
+            "parent_contact": "03001234583",
+            "address": "Sukkur",
+            "image": "hassan.jpg",
+            "username": "IT-003",
+            "password": "hassan123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 85000,
+                "due": 0,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-004",
+            "name": "Taqui Ali",
+            "class": "Information Technology",
+            "section": "B",
+            "parent_contact": "03001234584",
+            "address": "Karachi",
+            "image": "download.png",
+            "username": "IT-004",
+            "password": "taqui123",
+            "admission_date": "2026-02-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 15000,
+                "due": 70000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-005",
+            "name": "Pooja Oad",
+            "class": "Information Technology",
+            "section": "C",
+            "parent_contact": "03001234585",
+            "address": "Lahore",
+            "image": "default.png",
+            "username": "IT-005",
+            "password": "pooja123",
+            "admission_date": "2026-01-10",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 40000,
+                "due": 45000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-006",
+            "name": "Ramesh Kumar",
+            "class": "Information Technology",
+            "section": "C",
+            "parent_contact": "03001234586",
+            "address": "Hyderabad",
+            "image": "ramesh.jpg",
+            "username": "IT-006",
+            "password": "ramesh123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 85000,
+                "due": 0,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-007",
+            "name": "Rehman Ali",
+            "class": "Information Technology",
+            "section": "D",
+            "parent_contact": "03001234587",
+            "address": "Karachi",
+            "image": "rehman.jpg",
+            "username": "IT-007",
+            "password": "rehman123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 20000,
+                "due": 65000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-008",
+            "name": "Mehak Ali",
+            "class": "Information Technology",
+            "section": "D",
+            "parent_contact": "03001234588",
+            "address": "Sukkur",
+            "image": "default.png",
+            "username": "IT-008",
+            "password": "mehak123",
+            "admission_date": "2026-02-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 70000,
+                "due": 15000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-009",
+            "name": "Shagil Noor",
+            "class": "Information Technology",
+            "section": "E",
+            "parent_contact": "03001234589",
+            "address": "Hyderabad",
+            "image": "shagil.jpg",
+            "username": "IT-009",
+            "password": "shagil123",
+            "admission_date": "2026-01-15",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 35000,
+                "due": 50000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-010",
+            "name": "Jamshaid Ali",
+            "class": "Information Technology",
+            "section": "E",
+            "parent_contact": "03001234590",
+            "address": "Karachi",
+            "image": "jamshaid.jpg",
+            "username": "IT-010",
+            "password": "jamshaid123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 85000,
+                "due": 0,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-011",
+            "name": "Sheeraz Ali",
+            "class": "Information Technology",
+            "section": "F",
+            "parent_contact": "03001234591",
+            "address": "Lahore",
+            "image": "download.png",
+            "username": "IT-011",
+            "password": "sheeraz123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 10000,
+                "due": 75000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-012",
+            "name": "Sarfraz Ali",
+            "class": "Information Technology",
+            "section": "F",
+            "parent_contact": "03001234592",
+            "address": "Hyderabad",
+            "image": "sarfraz.jpg",
+            "username": "IT-012",
+            "password": "sarfraz123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 85000,
+                "due": 0,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-013",
+            "name": "Zahid Ali",
+            "class": "Information Technology",
+            "section": "G",
+            "parent_contact": "03001234593",
+            "address": "Karachi",
+            "image": "zahid.jpg",
+            "username": "IT-013",
+            "password": "zahid123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 25000,
+                "due": 60000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-014",
+            "name": "Orangzeb",
+            "class": "Information Technology",
+            "section": "G",
+            "parent_contact": "03001234594",
+            "address": "Sukkur",
+            "image": "orangzeb.jpg",
+            "username": "IT-014",
+            "password": "orangzeb123",
+            "admission_date": "2026-01-10",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 65000,
+                "due": 20000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-015",
+            "name": "Aftab Ali",
+            "class": "Information Technology",
+            "section": "H",
+            "parent_contact": "03001234595",
+            "address": "Karachi",
+            "image": "aftab.jpg",
+            "username": "IT-015",
+            "password": "aftab123",
+            "admission_date": "2026-01-15",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 30000,
+                "due": 55000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-016",
+            "name": "Abdul Qayoom",
+            "class": "Information Technology",
+            "section": "H",
+            "parent_contact": "03001234596",
+            "address": "Hyderabad",
+            "image": "qayoom.jpg",
+            "username": "IT-016",
+            "password": "qayoom123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 85000,
+                "due": 0,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-017",
+            "name": "Bhavesh Jeet",
+            "class": "Information Technology",
+            "section": "H",
+            "parent_contact": "03001234597",
+            "address": "Lahore",
+            "image": "download.png",
+            "username": "IT-017",
+            "password": "bhavesh123",
+            "admission_date": "2026-02-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 15000,
+                "due": 70000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-018",
+            "name": "Leaved",
+            "class": "Information Technology",
+            "section": "A",
+            "parent_contact": "",
+            "address": "",
+            "image": "download.png",
+            "username": "IT-018",
+            "password": "leaved123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 0,
+                "due": 85000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-019",
+            "name": "Leaved",
+            "class": "Information Technology",
+            "section": "B",
+            "parent_contact": "",
+            "address": "",
+            "image": "download.png",
+            "username": "IT-019",
+            "password": "leaved123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 0,
+                "due": 85000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-020",
+            "name": "Leaved",
+            "class": "Information Technology",
+            "section": "C",
+            "parent_contact": "",
+            "address": "",
+            "image": "download.png",
+            "username": "IT-020",
+            "password": "leaved123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 0,
+                "due": 85000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-021",
+            "name": "Leaved",
+            "class": "Information Technology",
+            "section": "D",
+            "parent_contact": "",
+            "address": "",
+            "image": "download.png",
+            "username": "IT-021",
+            "password": "leaved123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 0,
+                "due": 85000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-022",
+            "name": "Leaved",
+            "class": "Information Technology",
+            "section": "E",
+            "parent_contact": "",
+            "address": "",
+            "image": "download.png",
+            "username": "IT-022",
+            "password": "leaved123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 0,
+                "due": 85000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-023",
+            "name": "Leaved",
+            "class": "Information Technology",
+            "section": "F",
+            "parent_contact": "",
+            "address": "",
+            "image": "download.png",
+            "username": "IT-023",
+            "password": "leaved123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 0,
+                "due": 85000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-024",
+            "name": "Leaved",
+            "class": "Information Technology",
+            "section": "G",
+            "parent_contact": "",
+            "address": "",
+            "image": "download.png",
+            "username": "IT-024",
+            "password": "leaved123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 0,
+                "due": 85000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "IT-025",
+            "name": "Leaved",
+            "class": "Information Technology",
+            "section": "H",
+            "parent_contact": "",
+            "address": "",
+            "image": "download.png",
+            "username": "IT-025",
+            "password": "leaved123",
+            "admission_date": "2026-01-01",
+            "attendance": {},
+            "fees": {
+                "total": 85000,
+                "paid": 0,
+                "due": 85000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "CS-007",
+            "name": "Ali Raza",
+            "class": "Computer Science",
+            "section": "A",
+            "parent_contact": "03001234598",
+            "address": "Karachi",
+            "image": "default.png",
+            "username": "CS-007",
+            "password": "ali123",
+            "admission_date": "2026-03-01",
+            "attendance": {},
+            "fees": {
+                "total": 95000,
+                "paid": 50000,
+                "due": 45000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "CS-008",
+            "name": "Fatima Zehra",
+            "class": "Computer Science",
+            "section": "B",
+            "parent_contact": "03001234599",
+            "address": "Hyderabad",
+            "image": "default.png",
+            "username": "CS-008",
+            "password": "fatima123",
+            "admission_date": "2026-03-01",
+            "attendance": {},
+            "fees": {
+                "total": 95000,
+                "paid": 95000,
+                "due": 0,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "PM-005",
+            "name": "Hassan Ali",
+            "class": "Pre-Medical",
+            "section": "A",
+            "parent_contact": "03001234600",
+            "address": "Lahore",
+            "image": "default.png",
+            "username": "PM-005",
+            "password": "hassan123",
+            "admission_date": "2026-03-01",
+            "attendance": {},
+            "fees": {
+                "total": 95000,
+                "paid": 30000,
+                "due": 65000,
+                "transactions": []
+            },
+            "marks": {}
+        },
+        {
+            "roll": "PE-005",
+            "name": "Sana Khan",
+            "class": "Pre-Engineering",
+            "section": "C",
+            "parent_contact": "03001234601",
+            "address": "Karachi",
+            "image": "default.png",
+            "username": "PE-005",
+            "password": "sana123",
+            "admission_date": "2026-03-01",
+            "attendance": {},
+            "fees": {
+                "total": 95000,
+                "paid": 85000,
+                "due": 10000,
+                "transactions": []
+            },
+            "marks": {}
+        }
+    ],
+    "notices": [
+        {
+            "id": 1,
+            "title": "📢 Welcome to New Semester",
+            "content": "Classes start from April 15th. All students must attend orientation.",
+            "date": "2026-04-10 10:00:00",
+            "author": "admin",
+            "target": "all",
+            "read_by": [
+                {
+                    "roll": "CS-002",
+                    "name": "Oshaque Ali",
+                    "read_at": "2026-04-27 09:03:56"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "👨‍🏫 Teachers Meeting",
+            "content": "All teachers must attend meeting on April 12th at 2:00 PM in Conference Hall.",
+            "date": "2026-04-08 09:30:00",
+            "author": "admin",
+            "target": "teacher",
+            "read_by": []
+        },
+        {
+            "id": 3,
+            "title": "🎓 Computer Science Class Notice",
+            "content": "Programming assignment submission deadline is April 20th.",
+            "date": "2026-04-09 14:00:00",
+            "author": "teacher_cs",
+            "target": "class",
+            "target_class": "Computer Science",
+            "read_by": [
+                {
+                    "roll": "CS-002",
+                    "name": "Oshaque Ali",
+                    "read_at": "2026-04-27 09:03:56"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "title": "💰 Fee Submission Deadline",
+            "content": "Last date for fee submission is April 25th. Late fee will be charged.",
+            "date": "2026-04-07 11:00:00",
+            "author": "admin",
+            "target": "all",
+            "read_by": [
+                {
+                    "roll": "CS-002",
+                    "name": "Oshaque Ali",
+                    "read_at": "2026-04-27 09:03:56"
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "title": "📝 Notice for Sajjad Siyal",
+            "content": "Please submit your project report by tomorrow.",
+            "date": "2026-04-10 09:00:00",
+            "author": "admin",
+            "target": "specific",
+            "target_roll": "CS-001",
+            "target_name": "Sajjad Siyal",
+            "read_by": []
+        },
+        {
+            "id": 6,
+            "title": "🔬 Pre-Medical Lab Schedule",
+            "content": "Biology practical will be held on April 18th.",
+            "date": "2026-04-06 08:00:00",
+            "author": "teacher_medical",
+            "target": "class",
+            "target_class": "Pre-Medical",
+            "read_by": []
+        },
+        {
+            "id": 7,
+            "title": "📐 Pre-Engineering Workshop",
+            "content": "Engineering workshop on April 22nd. All students must attend.",
+            "date": "2026-04-05 10:00:00",
+            "author": "teacher_eng",
+            "target": "class",
+            "target_class": "Pre-Engineering",
+            "read_by": []
+        },
+        {
+            "id": 8,
+            "title": "💻 IT Department Hackathon",
+            "content": "Annual Hackathon on April 30th. Register before April 25th.",
+            "date": "2026-04-04 12:00:00",
+            "author": "teacher_it",
+            "target": "class",
+            "target_class": "Information Technology",
+            "read_by": []
+        }
+    ]
+}
